@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PostAssesstmentTraining.Tests/PostAssesstmentTraining.Tests.csproj" />
+  <Project Path="PostAssesstmentTraining/PostAssesstmentTraining.csproj" />
+</Solution>
